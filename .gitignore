@@ -1,0 +1,21 @@
+# Training data
+data/
+*.zip
+
+# Duplicate model format
+models/*.h5
+
+# TensorBoard logs
+logs/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test images (exclude all except root-level test images)
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
